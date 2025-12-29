@@ -1,3 +1,4 @@
+:::mermaid
 flowchart LR
 
     A[程式啟動] --> B[開始畫面]
@@ -21,3 +22,4 @@ flowchart LR
 
     H --> I[更新最高分]
     I --> B
+:::
